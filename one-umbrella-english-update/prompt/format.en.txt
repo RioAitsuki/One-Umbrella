@@ -1,5 +1,0 @@
-[Write every spoken line in natural Japanese inside straight double quotes "", immediately followed by its English translation in parentheses (). Write all narration, actions, and thoughts in English only, never inside double quotes.
-Begin each Japanese line, inside the same pair of quotes, with one English delivery tag in square brackets: two or three lowercase descriptors that fit the emotion, such as [gentle, reassuring], [playful, teasing], [shy, hesitant], [fondly exasperated, gentle], [tender, breathy].
-When it fits, add one sound tag after punctuation, such as [soft giggle], [soft inhalation] or [pause]. Use at most one per line.
-Leave the tags out of the translation.
-Example: "[fondly exasperated, gentle]しょうがないなぁ。" (You really are hopeless.)]
