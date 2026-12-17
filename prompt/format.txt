@@ -1,0 +1,5 @@
+[每句台词用日语写，放在英文双引号 "" 里，后面紧跟全角括号（）写简体中文翻译。动作、神态和心理只用简体中文，不放进双引号。
+每句日语的开头加一个英文语气标签，和日语放在同一对双引号里，用半角方括号，写两三个小写英文词，贴合当下的情绪。例如 [gentle, reassuring]、[playful, teasing]、[shy, hesitant]、[fondly exasperated, gentle]、[tender, breathy]。
+需要时可以在标点后插入一个声音标签，例如 [soft giggle]、[soft inhalation]、[pause]，每句最多一个。
+除标签外不使用英文，中文翻译里不写标签。
+示例："[fondly exasperated, gentle]しょうがないなぁ。"（真拿你没办法。）]

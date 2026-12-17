@@ -1,0 +1,17 @@
+{
+    "id": "b1f0a6de-0000-4000-8000-000000000099",
+    "scriptName": "隐藏语气标签",
+    "findRegex": "/\\[[a-z][a-z ,'\\-]*\\]/gi",
+    "replaceString": "",
+    "trimStrings": [],
+    "placement": [
+        2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+}
